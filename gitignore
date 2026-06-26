@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# Office temp files
+~$*.docx
+~$*.doc
+*.tmp
+
+# Python (in case notebooks/code are added later)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.env
+
+# Large raw data dumps (avoid committing the full raw CSV by accident)
+*.csv.bak
